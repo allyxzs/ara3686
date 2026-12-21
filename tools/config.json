@@ -1,0 +1,33 @@
+{
+ "n": 3686,
+ "name": "Orienteering Scale & Distance Calculator",
+ "function": "converts map measurements for orienteering courses: real distance and area from the scale you type in",
+ "palette": "#f43f5e",
+ "layout": "bench",
+ "port": 36860,
+ "defaults": [
+  8.0,
+  10000.0,
+  40.0,
+  1.0
+ ],
+ "result": [
+  0.8,
+  100.0,
+  0.4,
+  0.4
+ ],
+ "inputs": [
+  "Map distance (cm)",
+  "Scale denominator (1:x, enter x)",
+  "Map area (cm2)",
+  "Sheets"
+ ],
+ "outputs": [
+  "Real distance (km)",
+  "Meters per map cm",
+  "Real area (km2)",
+  "Total area, all sheets (km2)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 108 V14\" stroke=\"#f43f5e\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M34 16 L92 30 L34 48Z\" fill=\"#f43f5e\"/><circle cx=\"86\" cy=\"92\" r=\"12\" fill=\"none\" stroke=\"#f43f5e\" stroke-width=\"6\"/></svg>"
+}
