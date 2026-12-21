@@ -1,0 +1,10 @@
+name: ara3686
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Orienteering Scale & Distance Calculator — converts map measurements for orienteering courses: real distance and area from the scale you type in (ARA 3686, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3686:
+    main: src/main.cr
